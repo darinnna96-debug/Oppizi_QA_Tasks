@@ -33,5 +33,5 @@ Manual test suite for the admin dashboard feature that lets managers reassign ro
 2. **Test Data Table** – users, campaigns (A–G), agents, routes with their schedules, and a table mapping each test case to its data (e.g. Campaign A → Ivan Petrov → R-101 ⇒ Dimitar Vasilev).
 3. **Audit and Email Verification** – 9 API test cases (45–53) checking the audit log, the application logs and a mock inbox (Mailpit).
 4. **Bug Reporting Sample** – BUG-142: an agent can be booked on two routes at once when the campaigns are in different timezones.
-5. **Assumptions & Risks** – 12 unclear points to confirm with the product owner, and the key risks if edge cases aren't covered.
+5. **Assumptions & Risks** – 13 unclear points to confirm with the product owner, and the key risks if edge cases aren't covered.
 6. **Checklist for Regression Impact** – grouped by the system components from Part 1.
