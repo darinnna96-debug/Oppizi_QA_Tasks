@@ -23,11 +23,15 @@ Automated tests for the Open Charge Map API: `GET /poi/` and `GET /referencedata
 
 **How to run:** extract the zip, import the two files from `postman/` into Postman, set `apiKey` in the **Open Charge Map** environment, and run the collection (1 iteration, 300 ms delay). Full instructions, the test report and screenshots are inside the zip.
 
-## Part 3 – Manual Testing: Route Reassignment
+## Part 3 – Manual Testing
 
-Manual test documentation for reassigning routes across campaigns.
-- Test plan following ISTQB CTFL v4.0 and ISO/IEC/IEEE 29119-3
-- **70 use-case test cases:** functional, negative, edge, 24-hour lock, permissions, audit and email
-- Techniques: use case testing, decision table, equivalence partitioning, boundary value analysis, state transition, error guessing
-- Test data with relative dates, mapped to test cases; audit and email checks via UI, API, database and a mock inbox
-- Traceability matrix, sample defect report, assumptions and risks, regression checklist
+**File:** `Route_Reassignment_Manual_Test_Documentation.md`
+
+Manual test suite for the admin dashboard feature that lets managers reassign routes across campaigns. The document follows the six items in the assignment:
+
+1. **Test Design** – 44 test cases written as manager tasks: functional, negative, edge cases, the 24-hour lock and permissions. Also a table of all 8 combinations of the three reassignment rules.
+2. **Test Data Table** – users, campaigns (A–G), agents, routes with their schedules, and a table mapping each test case to its data (e.g. Campaign A → Ivan Petrov → R-101 ⇒ Dimitar Vasilev).
+3. **Audit and Email Verification** – 9 API test cases (45–53) checking the audit log, the application logs and a mock inbox (Mailpit).
+4. **Bug Reporting Sample** – BUG-142: an agent can be booked on two routes at once when the campaigns are in different timezones.
+5. **Assumptions & Risks** – 12 unclear points to confirm with the product owner, and the key risks if edge cases aren't covered.
+6. **Checklist for Regression Impact** – grouped by the system components from Part 1.
